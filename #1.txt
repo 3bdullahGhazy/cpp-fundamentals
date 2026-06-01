@@ -1,0 +1,12 @@
+#include <iostream>
+using namespace std;
+
+void pname()
+{
+	cout << "Abdallah Ahmed Mahmoud Mohammed" << endl;
+}
+int main()
+{
+	pname();
+	return 0;
+}

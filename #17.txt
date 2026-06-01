@@ -1,0 +1,16 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+	int a, h;
+	cout << "Enter number a: " << endl;
+	cin >> a;
+	cout << "Enter number h: " << endl;
+	cin >> h;
+
+	int Area = (a/2) * h;
+	cout << endl << Area << endl;
+
+	return 0;
+}

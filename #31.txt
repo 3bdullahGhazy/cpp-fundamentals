@@ -1,0 +1,18 @@
+#include <iostream>
+#include <cmath>
+
+using namespace std;
+
+void powers()
+{
+	int num;
+	cout << "Enter number: " << endl;
+	cin >> num;
+	cout << round(pow(num, 2)) << endl << round(pow(num, 3)) << endl << round(pow(num, 4)) << endl;
+}
+
+int main()
+{
+	powers();
+	return 0;
+}

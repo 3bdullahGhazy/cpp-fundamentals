@@ -1,0 +1,30 @@
+#include <iostream>
+#include <cmath>
+using namespace std;
+
+void cal()
+{
+	int sec;
+	cout << "Enter seconds number: " << endl;
+	cin >> sec;
+
+	int dps = 24 * pow(60, 2);
+	int hps = pow(60, 2);
+	int mps = 60;
+
+	int totaldays = floor(sec / dps);
+	int reminder = sec % dps;
+	int totalhours = floor(reminder / hps);
+	reminder = reminder % hps;
+	int totalmins = floor(reminder / mps);
+	reminder = reminder % mps;
+	int totalsecs = reminder;
+
+	cout << endl << round(totaldays) << " : " << round(totalhours) << " : " << round(totalmins) << " : " << round(totalsecs) << endl;
+}
+
+int main()
+{
+	cal();
+	return 0;
+}

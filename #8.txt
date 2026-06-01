@@ -1,0 +1,19 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main()
+{
+	float grade;
+	cout << "Enter grade: " << endl;
+	cin >> grade;
+	if (grade >= 50)
+	{
+		cout << endl << "Passed!" << endl;
+	}
+	else
+	{
+		cout << endl << "Failed!" << endl;
+	}
+	return 0;
+}

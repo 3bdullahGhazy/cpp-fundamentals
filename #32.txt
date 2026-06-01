@@ -1,0 +1,22 @@
+#include <iostream>
+#include <cmath>
+
+using namespace std;
+
+int rp(int n, int m)
+{
+	return round(pow(n, m));
+}
+
+int main()
+{
+	int num, m;
+	cout << "Enter number: ";
+	cin >> num;
+	cout << "Enter M: ";
+	cin >> m;
+
+	cout << endl << rp(num, m) << endl;
+
+	return 0;
+}

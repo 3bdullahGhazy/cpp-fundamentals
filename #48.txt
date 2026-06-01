@@ -1,0 +1,17 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+	int loan, months;
+
+	cout << "Enter loan amount: " << endl;
+	cin >> loan;
+	cout << "Enter Months: " << endl;
+	cin >> months;
+
+	int monthlypayment = loan / months;
+	cout << endl << monthlypayment << endl;
+
+	return 0;
+}

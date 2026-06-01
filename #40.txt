@@ -1,0 +1,16 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+	int billvalue;
+
+	cout << "Enter Bill value: " << endl;
+	cin >> billvalue;
+
+	float servicefee = billvalue * 1.1;
+	float salestax = servicefee * 1.16;
+	cout << endl << salestax << endl;
+
+	return 0;
+}

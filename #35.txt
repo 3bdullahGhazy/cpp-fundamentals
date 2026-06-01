@@ -1,0 +1,25 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+	int penny, nickel, dime, quarter, dollar;
+
+	cout << "Enter Pennies: " << endl;
+	cin >> penny;
+	cout << "Enter Nickels: " << endl;
+	cin >> nickel;
+	cout << "Enter Dimes: " << endl;
+	cin >> dime;
+	cout << "Enter Quarters: " << endl;
+	cin >> quarter;
+	cout << "Enter Dollars: " << endl;
+	cin >> dollar;
+
+	float totalpenny = penny + nickel * 5 + dime * 10 + quarter * 25 + dollar * 100;
+	float totaldollar = totalpenny / 100;
+
+	cout << totalpenny << endl << totaldollar <<endl;
+	
+	return 0;
+}

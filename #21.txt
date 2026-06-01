@@ -1,0 +1,22 @@
+#include <iostream>
+#include <cmath>
+
+using namespace std;
+
+float Area(int l) 
+{
+	const float pi = 3.14;
+	return (l * l) / (pi * 4);
+}
+
+int main()
+{
+	int l;
+	
+	cout << "Enter number l: " << endl;
+	cin >> l;
+
+	cout << endl << floor(Area(l)) << endl;
+
+	return 0;
+}

@@ -1,0 +1,20 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+	int a, b, c;
+
+	cout << "Enter Mark 1: " << endl;
+	cin >> a;
+
+	cout << "Enter Mark 2: " << endl;
+	cin >> b;
+
+	cout << "Enter Mark 3: " << endl;
+	cin >> c;
+
+	cout << "\nAverage = " << (a + b + c) / 3 << endl;
+
+	return 0;
+}

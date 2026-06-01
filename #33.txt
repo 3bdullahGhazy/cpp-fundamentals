@@ -1,0 +1,33 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+	int grade;
+	cout << "Enter your Grade: "; cin >> grade;
+	if (grade >= 90)
+	{
+		cout << endl << "A" << endl;
+	}
+	else if (grade >= 80)
+	{
+		cout << endl << "B" << endl;
+	}
+	else if (grade >= 70)
+	{
+		cout << endl << "C" << endl;
+	}
+	else if (grade >= 60)
+	{
+		cout << endl << "D" << endl;
+	}
+	else if (grade >= 50)
+	{
+		cout << endl << "E" << endl;
+	}
+	else
+	{
+		cout << endl << "F" << endl;
+	}
+	return 0;
+}

@@ -1,0 +1,26 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+	float mark1, mark2, mark3;
+	cout << "Enter Mark 1: ";
+	cin >> mark1;
+	cout << endl << "Enter Mark 2: ";
+	cin >> mark2;
+	cout << endl << "Enter Mark 3: ";
+	cin >> mark3;
+
+	float avg = (mark1 + mark2 + mark3) / 3;
+	cout << endl << avg;
+
+	if (avg >= 50)
+	{
+		cout << endl << "Passed!" << endl;
+	}
+	else
+	{
+		cout << endl << "Failed" << endl;
+	}
+	return 0;
+}

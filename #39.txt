@@ -1,0 +1,17 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+	int totalbill, cashpaid;
+
+	cout << "Enter total bill: " << endl;
+	cin >> totalbill;
+	cout << "Enter cash paid: " << endl;
+	cin >> cashpaid;
+
+	int reminder = cashpaid - totalbill;
+	cout << endl << reminder << endl;
+
+	return 0;
+}

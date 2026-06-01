@@ -1,0 +1,17 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+	int pin;
+	cout << "Enter PIN: "; cin >> pin;
+	if (pin == 1234)
+	{
+		cout << endl << "Your balance is: 7500" << endl;
+	}
+	else
+	{
+		cout << endl << "Wronge PIN" << endl;
+	}
+	return 0;
+}

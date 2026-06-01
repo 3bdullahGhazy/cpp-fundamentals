@@ -1,0 +1,20 @@
+#include <iostream>
+#include <cmath>
+using namespace std;
+
+float area(int a, int d)
+{
+	return a * (sqrt(pow(d, 2) - pow(a, 2)));
+}
+
+int main()
+{
+	int a, d;
+	cout << "Enter a: ";
+	cin >> a;
+	cout << "Enter d: ";
+	cin >> d;
+
+	cout << endl << area(a, d) << endl;
+	return 0;
+}

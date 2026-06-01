@@ -1,0 +1,37 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+enum enOperationType { plus = 1, minus = 2, multiply = 3, divide = 4 };
+
+int main()
+{
+	int num1, num2;
+	int OperationType;
+
+	cout << "Enter number 1: "; cin >> num1;
+	cout << endl << "Enter number 2: "; cin >> num2;
+	cout << endl << "(1) Plus" << endl << "(2) Minus" << endl << "(3) Multiply" << endl << "(4) Divide" << endl;
+	cin >> OperationType;
+	
+	enOperationType type = (enOperationType)OperationType;
+
+	switch (type)
+	{
+	case 1:
+		cout << endl << num1 + num2 << endl;
+		break;
+	case 2:
+		cout << endl << num1 - num2 << endl;
+		break;
+	case 3:
+		cout << endl << num1 * num2 << endl;
+		break;
+	case 4:
+		cout << endl << num1 / num2 << endl;
+		break;
+	default:
+		cout << endl << "Wrong Operation Type" << endl;
+	}
+	return 0;
+}

@@ -1,0 +1,22 @@
+#include <iostream>
+#include <cmath>
+
+using namespace std;
+
+float area(int d)
+{
+	const float pi = 3.14;
+	return (pi * (d * d)) / 4;
+}
+
+int main()
+{
+	int d;
+	
+	cout << "Enter number d: " << endl;
+	cin >> d;
+
+	cout << endl << ceil(area(d)) << endl;
+
+	return 0;
+}

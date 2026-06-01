@@ -1,0 +1,24 @@
+#include <iostream>
+#include <cmath>
+using namespace std;
+
+int totalsec(int days, int hour, int min, int sec)
+{
+	return (days * 24 * pow(60, 2) + (hour * pow(60, 2)) + (min * 60) + sec);
+}
+
+int main()
+{
+	int days, hour, min, sec;
+	cout << "Enter days number: " << endl;
+	cin >> days;
+	cout << "Enter hours number: " << endl;
+	cin >> hour;
+	cout << "Enter minutes number: " << endl;
+	cin >> min;
+	cout << "Enter seconds number: " << endl;
+	cin >> sec;
+
+	cout << endl << round(totalsec(days, hour, min, sec)) << " seconds" << endl;
+	return 0;
+}
